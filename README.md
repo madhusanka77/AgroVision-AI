@@ -2,6 +2,10 @@
 
 ### Intelligent Plant Disease Detection & Explainable Crop Health Analysis
 
+## Live Application
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-AgroVision%20AI-16A34A?style=for-the-badge&logo=streamlit)](https://agrovision-ai-7.streamlit.app/)
+
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.21.0-FF6F00?logo=tensorflow&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web_App-FF4B4B?logo=streamlit&logoColor=white)
