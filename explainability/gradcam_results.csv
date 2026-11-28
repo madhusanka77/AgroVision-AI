@@ -1,0 +1,11 @@
+Actual Class,Predicted Class,Confidence (%),Correct
+"Pepper,_bell___Bacterial_spot","Pepper,_bell___Bacterial_spot",99.93,True
+"Pepper,_bell___healthy","Pepper,_bell___healthy",99.96,True
+Potato___Early_blight,Potato___Early_blight,99.06,True
+Potato___Late_blight,Potato___Late_blight,90.13,True
+Potato___healthy,Potato___healthy,97.69,True
+Tomato___Early_blight,"Pepper,_bell___Bacterial_spot",69.26,False
+Tomato___Late_blight,Tomato___Late_blight,98.36,True
+Tomato___Leaf_Mold,Tomato___Leaf_Mold,97.13,True
+Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,99.95,True
+Tomato___healthy,Tomato___healthy,99.9,True

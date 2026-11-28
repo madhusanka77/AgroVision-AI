@@ -1,0 +1,52 @@
+{
+    "project_name": "AgroVision AI",
+    "selected_model": "EfficientNetB0",
+    "selection_metric": "validation_loss",
+    "total_images": 4652,
+    "training_images": 3246,
+    "validation_images": 699,
+    "testing_images": 707,
+    "num_classes": 10,
+    "class_names": [
+        "Pepper,_bell___Bacterial_spot",
+        "Pepper,_bell___healthy",
+        "Potato___Early_blight",
+        "Potato___Late_blight",
+        "Potato___healthy",
+        "Tomato___Early_blight",
+        "Tomato___Late_blight",
+        "Tomato___Leaf_Mold",
+        "Tomato___Septoria_leaf_spot",
+        "Tomato___healthy"
+    ],
+    "image_size": [
+        224,
+        224
+    ],
+    "selected_model_metrics": {
+        "Model": "EfficientNetB0",
+        "Accuracy (%)": 91.7963224893918,
+        "Precision (%)": 92.2593838294448,
+        "Recall (%)": 92.26666666666667,
+        "F1-Score (%)": 91.88630001596867,
+        "Test Loss": 0.2768748104572296
+    },
+    "model_comparison": [
+        {
+            "Model": "MobileNetV2",
+            "Accuracy (%)": 90.38189533239039,
+            "Precision (%)": 90.28228962094019,
+            "Recall (%)": 90.93333333333334,
+            "F1-Score (%)": 90.17801095878607,
+            "Test Loss": 0.3166329562664032
+        },
+        {
+            "Model": "EfficientNetB0",
+            "Accuracy (%)": 91.7963224893918,
+            "Precision (%)": 92.2593838294448,
+            "Recall (%)": 92.26666666666667,
+            "F1-Score (%)": 91.88630001596867,
+            "Test Loss": 0.2768748104572296
+        }
+    ]
+}

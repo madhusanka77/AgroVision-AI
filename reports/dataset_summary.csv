@@ -1,0 +1,11 @@
+Class,train,validation,test,Total
+Tomato___healthy,350,75,75,500
+Tomato___Early_blight,350,75,75,500
+Tomato___Late_blight,350,75,75,500
+Tomato___Leaf_Mold,350,75,75,500
+Tomato___Septoria_leaf_spot,350,75,75,500
+Potato___healthy,96,24,32,152
+Potato___Early_blight,350,75,75,500
+Potato___Late_blight,350,75,75,500
+"Pepper,_bell___healthy",350,75,75,500
+"Pepper,_bell___Bacterial_spot",350,75,75,500
